@@ -10,7 +10,7 @@
 <summary> 1주차 </summary>
 <p>
 
-- [Day1]
+- [Day1] (https://github.com/Im-still-hungry/modumarket-client/wiki/Day1)
 
 </p>
 </details>
