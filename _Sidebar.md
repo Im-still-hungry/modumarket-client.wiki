@@ -1,7 +1,7 @@
-### 📋 API 명세서 목록
+### 📌 API 명세서 목록
 * [API]
 
-### 🖼 Figma
+### 📌 Figma
 * [Figma](https://www.figma.com/file/NsDXvi7AHD9XtkwEzDwIST/%EB%AA%A8%EB%91%90%EC%9D%98%EC%8B%9C%EC%9E%A5-wireframe?node-id=0%3A1)
 
 ### 📌 스크럼 일지
